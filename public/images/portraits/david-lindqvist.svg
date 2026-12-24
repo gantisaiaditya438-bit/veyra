@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#112A36"/>
+      <stop offset="55%" stop-color="#0B1322"/>
+      <stop offset="100%" stop-color="#070A13"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="76%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#54E5FF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="sil" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#182E3E"/>
+      <stop offset="100%" stop-color="#0B1524"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+  <circle cx="200" cy="186" r="142" stroke="url(#ring)" stroke-width="1" stroke-dasharray="5 5" opacity="0.5"/>
+  <ellipse cx="200" cy="188" rx="164" ry="50" transform="rotate(-26 200 188)" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="1"/>
+  <circle cx="322" cy="120" r="3" fill="#2DD4BF" fill-opacity="0.9"/>
+  <circle cx="80" cy="252" r="2.5" fill="#54E5FF" fill-opacity="0.8"/>
+  <circle cx="200" cy="152" r="56" fill="url(#sil)" stroke="#54E5FF" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M84 378c10-68 58-108 116-108s106 40 116 108" fill="url(#sil)" stroke="#2DD4BF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="200" y="166" text-anchor="middle" fill="#DBFFF9" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="600" letter-spacing="2">DL</text>
+  <rect x="22" y="22" width="356" height="356" rx="18" stroke="#FFFFFF" stroke-opacity="0.06"/>
+</svg>
